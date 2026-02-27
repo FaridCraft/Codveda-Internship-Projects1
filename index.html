@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NexusFlow - Streamline your workflow with intelligent automation and seamless collaboration tools.">
+    <title>NexusFlow | Intelligent Workflow Automation</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===================== NAVIGATION BAR ===================== -->
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Primary Navigation">
+            <!-- Logo -->
+            <a href="#" class="nav__logo" aria-label="NexusFlow Home">
+                <svg class="nav__logo-icon" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                    <circle cx="18" cy="18" r="18" fill="url(#logoGrad)"/>
+                    <path d="M10 26V10l8 8 8-8v16" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0" y1="0" x2="36" y2="36">
+                            <stop stop-color="#6C63FF"/>
+                            <stop offset="1" stop-color="#3B82F6"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>NexusFlow</span>
+            </a>
+
+            <!-- Navigation Menu -->
+            <ul class="nav__menu" id="navMenu" role="menubar">
+                <li role="none"><a href="#hero" class="nav__link active" role="menuitem">Home</a></li>
+                <li role="none"><a href="#features" class="nav__link" role="menuitem">Features</a></li>
+                <li role="none"><a href="#stats" class="nav__link" role="menuitem">Results</a></li>
+                <li role="none"><a href="#testimonials" class="nav__link" role="menuitem">Testimonials</a></li>
+                <li role="none"><a href="#cta" class="nav__link" role="menuitem">Get Started</a></li>
+            </ul>
+
+            <!-- CTA Button (Desktop) -->
+            <a href="#cta" class="nav__cta btn btn--small">Start Free Trial</a>
+
+            <!-- Hamburger Menu Toggle -->
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ===================== HERO SECTION ===================== -->
+        <section class="hero" id="hero">
+            <!-- Animated background shapes -->
+            <div class="hero__bg" aria-hidden="true">
+                <div class="hero__shape hero__shape--1"></div>
+                <div class="hero__shape hero__shape--2"></div>
+                <div class="hero__shape hero__shape--3"></div>
+            </div>
+
+            <div class="hero__content container">
+                <div class="hero__text">
+                    <!-- Badge -->
+                    <span class="hero__badge fade-in">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path d="M8 1l2.1 4.3 4.7.7-3.4 3.3.8 4.7L8 11.8 3.8 14l.8-4.7L1.2 6l4.7-.7L8 1z" fill="#FBBF24"/>
+                        </svg>
+                        Now with AI-Powered Insights
+                    </span>
+
+                    <h1 class="hero__title fade-in">
+                        Streamline Your 
+                        <span class="hero__title-highlight">Workflow</span> 
+                        with Intelligent Automation
+                    </h1>
+
+                    <p class="hero__description fade-in">
+                        NexusFlow combines powerful automation, real-time collaboration, 
+                        and AI-driven analytics to help your team ship faster, reduce errors, 
+                        and focus on what truly matters.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="hero__actions fade-in">
+                        <a href="#cta" class="btn btn--primary btn--large">
+                            Get Started Free
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#features" class="btn btn--outline btn--large">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M8 7l5 3-5 3V7z" fill="currentColor"/>
+                            </svg>
+                            Watch Demo
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicators -->
+                    <div class="hero__trust fade-in">
+                        <div class="hero__avatars" aria-hidden="true">
+                            <div class="hero__avatar" style="background: #6C63FF;">J</div>
+                            <div class="hero__avatar" style="background: #3B82F6;">A</div>
+                            <div class="hero__avatar" style="background: #10B981;">M</div>
+                            <div class="hero__avatar" style="background: #F59E0B;">K</div>
+                            <div class="hero__avatar" style="background: #EF4444;">R</div>
+                        </div>
+                        <p class="hero__trust-text">
+                            <strong>2,400+</strong> teams already onboard
+                            <span class="hero__stars" aria-label="5 star rating">★★★★★</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Hero Visual -->
+                <div class="hero__visual fade-in">
+                    <div class="hero__card">
+                        <div class="hero__card-header">
+                            <div class="hero__card-dots" aria-hidden="true">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="hero__card-title">Dashboard</span>
+                        </div>
+                        <div class="hero__card-body">
+                            <div class="hero__card-chart">
+                                <div class="hero__bar" style="--height: 40%;"></div>
+                                <div class="hero__bar" style="--height: 65%;"></div>
+                                <div class="hero__bar" style="--height: 45%;"></div>
+                                <div class="hero__bar" style="--height: 80%;"></div>
+                                <div class="hero__bar" style="--height: 55%;"></div>
+                                <div class="hero__bar" style="--height: 90%;"></div>
+                                <div class="hero__bar" style="--height: 70%;"></div>
+                            </div>
+                            <div class="hero__card-stats">
+                                <div class="hero__stat">
+                                    <span class="hero__stat-value">+47%</span>
+                                    <span class="hero__stat-label">Productivity</span>
+                                </div>
+                                <div class="hero__stat">
+                                    <span class="hero__stat-value">-32%</span>
+                                    <span class="hero__stat-label">Time Wasted</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== FEATURES SECTION ===================== -->
+        <section class="features" id="features">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="section-header fade-in">
+                    <span class="section-header__tag">Features</span>
+                    <h2 class="section-header__title">Everything You Need to <br>Ship Faster</h2>
+                    <p class="section-header__desc">
+                        Powerful tools designed to eliminate bottlenecks, automate repetitive tasks, 
+                        and give your team superpowers.
+                    </p>
+                </div>
+
+                <!-- Feature Cards Grid -->
+                <div class="features__grid">
+                    <!-- Feature 1 -->
+                    <article class="feature-card fade-in" tabindex="0">
+                        <div class="feature-card__icon feature-card__icon--purple" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                <path d="M14 2L2 7l12 5 12-5-12-5zM2 21l12 5 12-5M2 14l12 5 12-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Smart Automation</h3>
+                        <p class="feature-card__desc">
+                            Build powerful workflows without code. Automate repetitive tasks, 
+                            set triggers, and let AI handle the rest while you focus on strategy.
+                        </p>
+                        <a href="#" class="feature-card__link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                <path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </article>
+
+                    <!-- Feature 2 -->
+                    <article class="feature-card fade-in" tabindex="0">
+                        <div class="feature-card__icon feature-card__icon--blue" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                <path d="M21 14a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M14 10v4l2.5 2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M5 5l-2 2M23 5l2 2M5 23l-2-2M23 23l2-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Real-Time Collaboration</h3>
+                        <p class="feature-card__desc">
+                            Work together seamlessly with live cursors, instant updates, 
+                            and threaded discussions. No more version conflicts or email chains.
+                        </p>
+                        <a href="#" class="feature-card__link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                <path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </article>
+
+                    <!-- Feature 3 -->
+                    <article class="feature-card fade-in" tabindex="0">
+                        <div class="feature-card__icon feature-card__icon--green" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                <rect x="3" y="3" width="22" height="22" rx="4" stroke="currentColor" stroke-width="2"/>
+                                <path d="M9 14l3.5 3.5L19 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">AI-Powered Analytics</h3>
+                        <p class="feature-card__desc">
+                            Get actionable insights with intelligent dashboards. Predict bottlenecks, 
+                            track KPIs, and make data-driven decisions effortlessly.
+                        </p>
+                        <a href="#" class="feature-card__link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                <path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </article>
+
+                    <!-- Feature 4 -->
+                    <article class="feature-card fade-in" tabindex="0">
+                        <div class="feature-card__icon feature-card__icon--orange" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                <path d="M14 3v3M14 22v3M3 14h3M22 14h3M6.2 6.2l2.1 2.1M19.7 19.7l2.1 2.1M6.2 21.8l2.1-2.1M19.7 8.3l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="14" cy="14" r="5" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Seamless Integrations</h3>
+                        <p class="feature-card__desc">
+                            Connect with 200+ tools you already love. Slack, GitHub, Figma, 
+                            Jira, and more — all synced in one unified workspace.
+                        </p>
+                        <a href="#" class="feature-card__link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                <path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </article>
+
+                    <!-- Feature 5 -->
+                    <article class="feature-card fade-in" tabindex="0">
+                        <div class="feature-card__icon feature-card__icon--pink" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                <path d="M14 25s-9-5.7-9-12.3C5 8.1 9 4 14 4s9 4.1 9 8.7S14 25 14 25z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="14" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Enterprise Security</h3>
+                        <p class="feature-card__desc">
+                            Bank-grade encryption, SSO, RBAC, and SOC 2 compliance. 
+                            Your data stays safe with end-to-end protection and audit logs.
+                        </p>
+                        <a href="#" class="feature-card__link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                <path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </article>
+
+                    <!-- Feature 6 -->
+                    <article class="feature-card fade-in" tabindex="0">
+                        <div class="feature-card__icon feature-card__icon--teal" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                                <path d="M4 21V7a2 2 0 012-2h16a2 2 0 012 2v14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M1 21h26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M10 9h8M10 13h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Custom Dashboards</h3>
+                        <p class="feature-card__desc">
+                            Build personalized views with drag-and-drop widgets. 
+                            Every team member sees exactly what matters most to them.
+                        </p>
+                        <a href="#" class="feature-card__link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                <path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== STATS SECTION ===================== -->
+        <section class="stats" id="stats">
+            <div class="container">
+                <div class="stats__grid">
+                    <div class="stat-item fade-in">
+                        <span class="stat-item__number" data-target="2400">0</span>
+                        <span class="stat-item__suffix">+</span>
+                        <p class="stat-item__label">Teams Worldwide</p>
+                    </div>
+                    <div class="stat-item fade-in">
+                        <span class="stat-item__number" data-target="98">0</span>
+                        <span class="stat-item__suffix">%</span>
+                        <p class="stat-item__label">Customer Satisfaction</p>
+                    </div>
+                    <div class="stat-item fade-in">
+                        <span class="stat-item__number" data-target="47">0</span>
+                        <span class="stat-item__suffix">%</span>
+                        <p class="stat-item__label">Productivity Boost</p>
+                    </div>
+                    <div class="stat-item fade-in">
+                        <span class="stat-item__number" data-target="200">0</span>
+                        <span class="stat-item__suffix">+</span>
+                        <p class="stat-item__label">Integrations</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== TESTIMONIALS SECTION ===================== -->
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <span class="section-header__tag">Testimonials</span>
+                    <h2 class="section-header__title">Loved by Teams <br>Everywhere</h2>
+                    <p class="section-header__desc">
+                        Don't just take our word for it — hear what our customers have to say.
+                    </p>
+                </div>
+
+                <div class="testimonials__grid">
+                    <!-- Testimonial 1 -->
+                    <blockquote class="testimonial-card fade-in">
+                        <div class="testimonial-card__stars" aria-label="5 star rating">★★★★★</div>
+                        <p class="testimonial-card__quote">
+                            "NexusFlow completely transformed how our engineering team operates. 
+                            We cut our sprint cycle time by 35% in the first month alone."
+                        </p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar" style="background: #6C63FF;" aria-hidden="true">SK</div>
+                            <div>
+                                <cite class="testimonial-card__name">Sarah Kim</cite>
+                                <span class="testimonial-card__role">VP of Engineering, TechCorp</span>
+                            </div>
+                        </div>
+                    </blockquote>
+
+                    <!-- Testimonial 2 -->
+                    <blockquote class="testimonial-card fade-in">
+                        <div class="testimonial-card__stars" aria-label="5 star rating">★★★★★</div>
+                        <p class="testimonial-card__quote">
+                            "The AI analytics alone are worth the investment. We're making faster, 
+                            smarter decisions and our stakeholders love the real-time dashboards."
+                        </p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar" style="background: #3B82F6;" aria-hidden="true">MR</div>
+                            <div>
+                                <cite class="testimonial-card__name">Marcus Rivera</cite>
+                                <span class="testimonial-card__role">Product Lead, ScaleUp Inc</span>
+                            </div>
+                        </div>
+                    </blockquote>
+
+                    <!-- Testimonial 3 -->
+                    <blockquote class="testimonial-card fade-in">
+                        <div class="testimonial-card__stars" aria-label="5 star rating">★★★★★</div>
+                        <p class="testimonial-card__quote">
+                            "Finally, a tool that our entire team actually wants to use. 
+                            The onboarding was seamless and support is incredibly responsive."
+                        </p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar" style="background: #10B981;" aria-hidden="true">EP</div>
+                            <div>
+                                <cite class="testimonial-card__name">Elena Petrova</cite>
+                                <span class="testimonial-card__role">COO, DesignWave Studio</span>
+                            </div>
+                        </div>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CTA SECTION ===================== -->
+        <section class="cta-section" id="cta">
+            <div class="container">
+                <div class="cta-box fade-in">
+                    <div class="cta-box__bg" aria-hidden="true">
+                        <div class="cta-box__circle cta-box__circle--1"></div>
+                        <div class="cta-box__circle cta-box__circle--2"></div>
+                    </div>
+                    <h2 class="cta-box__title">Ready to Supercharge Your Workflow?</h2>
+                    <p class="cta-box__desc">
+                        Join 2,400+ teams who've already made the switch. 
+                        Start your free 14-day trial — no credit card required.
+                    </p>
+                    <div class="cta-box__actions">
+                        <a href="#" class="btn btn--white btn--large">
+                            Start Free Trial
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="btn btn--ghost btn--large">Talk to Sales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__grid">
+                <!-- Footer Brand -->
+                <div class="footer__brand">
+                    <a href="#" class="nav__logo" aria-label="NexusFlow Home">
+                        <svg class="nav__logo-icon" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                            <circle cx="18" cy="18" r="18" fill="url(#logoGrad2)"/>
+                            <path d="M10 26V10l8 8 8-8v16" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="logoGrad2" x1="0" y1="0" x2="36" y2="36">
+                                    <stop stop-color="#6C63FF"/>
+                                    <stop offset="1" stop-color="#3B82F6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span>NexusFlow</span>
+                    </a>
+                    <p class="footer__brand-desc">
+                        Intelligent workflow automation for modern teams. 
+                        Ship faster, collaborate better, grow smarter.
+                    </p>
+                    <!-- Social Media Links -->
+                    <div class="footer__social" aria-label="Social media links">
+                        
+                        <a href="https://www.linkedin.com/in/farid-ullah-dev01/" class="footer__social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/FaridCraft" class="footer__social-link" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        
+                    </div>
+                </div>
+
+                <!-- Footer Links -->
+                <div class="footer__links">
+                    <h4 class="footer__links-title">Product</h4>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Integrations</a></li>
+                        
+                </div>
+
+                <div class="footer__links">
+                    <h4 class="footer__links-title">Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links">
+                    <h4 class="footer__links-title">Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                   
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer__bottom">
+                <p>&copy; <span id="currentYear"></span> NexusFlow. All rights reserved.</p>
+                <div class="footer__bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 16V4m0 0L4 10m6-6l6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
